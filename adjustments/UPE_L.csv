@@ -66,3 +66,5 @@ t0,t1,variable,adjust_function,adjust_value,comment,URL_graphic
 2025-08-30T21:00:00+00:00,,z_surf_2,add,-0.305,auto: 2025 z_surf_2 to z_ice_surf at end of ablation,
 2026-09-02T07:00:00+00:00,,z_surf_2,add,0.0557,auto: 2026 z_surf_2 to z_ice_surf at end of ablation,
 2026-11-26T00:10:00+00:00,,z_surf_combined,dynamic_adjust_after,,auto: shifts above reviewed up to here; automatic after,
+2026-08-12T00:00:00+00:00,2026-12-01T00:00:00+00:00,z_stake_cor,min_filter,5.5,isolated stake outliers of 0.8 to 4 m (suggested 2026-12; to review),
+2026-09-01T00:00:00+00:00,2026-10-01T00:00:00+00:00,z_pt_cor,max_filter,6.0,pressure transducer excursion to 17 m (suggested 2026-12; to review),

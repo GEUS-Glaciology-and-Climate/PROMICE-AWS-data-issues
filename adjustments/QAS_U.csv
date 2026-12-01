@@ -74,3 +74,5 @@ t0,t1,variable,adjust_function,adjust_value,comment,URL_graphic
 2022-09-24T05:00:00+00:00,,z_surf_2,add,1.0241,auto: 2022 z_surf_2 to z_ice_surf at end of ablation,
 2023-08-21T13:00:00+00:00,,z_surf_2,add,-0.2345,auto: 2023 z_surf_2 to z_ice_surf at end of ablation,
 2023-08-31T13:10:00+00:00,,z_surf_combined,dynamic_adjust_after,,auto: shifts above reviewed up to here; automatic after,
+2016-11-01T00:00:00+00:00,2016-12-01T00:00:00+00:00,z_boom_cor_u,min_filter,1.2,boom dropping to 0.3 m for a day and a half (suggested 2026-12; to review),
+2015-08-20T00:00:00+00:00,2016-12-31T00:00:00+00:00,z_stake_cor,max_filter,4.2,isolated stake outliers of 5 to 8 m (suggested 2026-12; to review),

@@ -80,3 +80,5 @@ t0,t1,variable,flag,comment,URL_graphic
 2023-02-03T00:00:00+00:00,2023-02-08T00:00:00+00:00,dlr ulr dsr usr,RIME,automatically detected as rime-affected (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/61
 2023-04-05T00:00:00+00:00,2023-04-12T00:00:00+00:00,dlr ulr dsr usr,RIME,automatically detected as rime-affected (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/61
 2024-10-01T00:00:00+00:00,2024-10-03T00:00:00+00:00,dlr ulr dsr usr,RIME,automatically detected as rime-affected (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/61
+2025-06-27T00:00:00+00:00,2025-07-16T00:00:00+00:00,z_stake,NAN,stake stuck at 1.3 m while the surface melts (suggested 2026-12; to review),
+2025-10-12T00:00:00+00:00,2026-12-01T00:00:00+00:00,z_stake,NAN,stake record ended in October 2025; only stray values afterwards (suggested 2026-12; to review),

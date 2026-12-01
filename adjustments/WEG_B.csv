@@ -1,2 +1,4 @@
 t0,t1,variable,adjust_function,adjust_value,comment,URL_graphic
 2026-11-18T10:10:00+00:00,,z_surf_combined,dynamic_adjust_after,,auto: shifts above reviewed up to here; automatic after,
+,,z_boom_cor_u,max_filter,2.65,echoes from further than the ground at 2.5 m (suggested 2026-12; to review),
+,,z_boom_cor_u,min_filter,1.8,constant echo at 1.43 m and outliers at installation (suggested 2026-12; to review),
