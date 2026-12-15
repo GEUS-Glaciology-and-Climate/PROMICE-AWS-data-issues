@@ -57,3 +57,4 @@ t0,t1,variable,flag,comment,URL_graphic
 2020-10-24T00:00:00+00:00,2020-11-09T00:00:00+00:00,dlr ulr dsr usr,RIME,automatically detected as rime-affected (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/61
 2020-11-25T00:00:00+00:00,2020-11-27T00:00:00+00:00,dlr ulr dsr usr,RIME,automatically detected as rime-affected (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/61
 2021-04-12T00:00:00+00:00,2021-04-15T00:00:00+00:00,dlr ulr dsr usr,RIME,automatically detected as rime-affected (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/61
+2011-07-08T18:00:00+00:00,2011-07-10T00:00:00+00:00,z_pt,NAN,"drop of 0.1 m in 30 hours, then flat for a week, while the snow still melts: dated the start of ablation on 2011-07-08 (suggested 2026-12)",

@@ -7,26 +7,27 @@ t0,t1,variable,adjust_function,adjust_value,comment,URL_graphic
 2023-08-31T00:00:00+00:00,,z_surf_2,add,-4.0,manually adjusted by bav,
 2021-08-31T00:00:00+00:00,,z_surf_2,add,2.9,manually adjusted by bav,
 2025-09-05T08:00:00+00:00,,z_surf_2,add,-2,manually adjusted by bav,
-2026-08-31T13:00:00+00:00,,z_surf_2,add,-3.5,manually adjusted by bav,
 
 2026-08-30T00:00:00+00:00,,z_surf_1,add,-2,manually adjusted by bav,
 2021-08-31T00:00:00+00:00,,z_surf_1,add,-0.3,manually adjusted by bav,
 
 2022-01-16T00:00:00+00:00,2022-04-16T00:00:00+00:00,z_surf_1,max_filter,1.65,manually adjusted by bav,
 2022-01-21T00:00:00+00:00,2022-03-21T00:00:00+00:00,z_stake_cor,max_filter,2.5,manually adjusted by bav,
-# auto-suggested 2026-11-24
+2026-08-29T00:00:00+00:00,,z_ice_surf,add,-7.38,pressure transducer re-installed: set to the surface of z_surf_1/z_surf_2 (suggested 2026-11),
+
 2023-09-15T00:10:00+00:00,,z_ice_surf,add,-12.6599,auto: z_ice_surf intercept removed,
-2024-08-03T15:00:00+00:00,,z_ice_surf,add,0.3594,auto: 2024 z_ice_surf to z_surf_2 at start of ablation,
-2022-08-29T00:00:00+00:00,,z_surf_1,add,-0.2813,auto: 2022 z_surf_1 to z_surf_2 after ablation,
-2023-08-28T23:50:00+00:00,,z_surf_1,add,-2.5164,auto: 2023 z_surf_1 to z_surf_2 after ablation,
-2024-08-29T14:00:00+00:00,,z_surf_1,add,-1.5143,auto: 2024 z_surf_1 to z_surf_2 after ablation,
-2025-08-31T18:50:00+00:00,,z_surf_1,add,-1.3438,auto: 2025 z_surf_1 to z_surf_2 after ablation,
 2020-08-29T15:00:00+00:00,,z_surf_2,add,-2.8416,auto: z_surf_2 relative to its first week,
-2024-08-29T14:00:00+00:00,,z_surf_2,add,-0.0547,auto: 2024 z_surf_2 to z_ice_surf at end of ablation,
-2025-08-31T18:50:00+00:00,,z_surf_2,add,-0.3525,auto: 2025 z_surf_2 to z_ice_surf at end of ablation,
-# --- proposed (surface height review 2026-11-26) ---
-2026-08-29T00:00:00+00:00,,z_ice_surf,add,-7.38,pressure transducer re-installed: set to the surface of z_surf_1/z_surf_2 (review 2026-11),
-# auto-suggested 2026-11-26 after surface height review
-2026-09-05T14:00:00+00:00,,z_surf_1,add,-0.1613,auto: 2026 z_surf_1 to z_surf_2 after ablation,
-2026-09-05T14:00:00+00:00,,z_surf_2,add,0.0084,auto: 2026 z_surf_2 to z_ice_surf at end of ablation,
-2026-11-26T19:10:00+00:00,,z_surf_combined,dynamic_adjust_after,,auto: shifts above reviewed up to here; automatic after,
+2026-07-27T00:00:00+00:00,2026-08-29T00:00:00+00:00,z_ice_surf,max_filter,-999,"pressure transducer erratic before its re-installation on 29 August 2026 (readings of 10-12 m passing the z_pt filters made a spike of 10 m): the stake continues the ablation (suggested 2026-12)",
+# auto-generated 2026-12-09 with pypromice feature/surface-height-ablation-dating
+2024-07-27T23:00:00+00:00,,z_ice_surf,add,0.0778,auto: 2024 z_ice_surf to z_surf_2 at end of ablation,
+2025-08-01T21:00:00+00:00,,z_ice_surf,add,0.1564,auto: 2025 z_ice_surf to the ice surface at the end of the previous ablation,
+2022-08-29T00:00:00+00:00,,z_surf_1,add,-0.6065,auto: 2022 z_surf_1 to z_surf_2 after ablation,
+2023-08-28T23:50:00+00:00,,z_surf_1,add,-2.5164,auto: 2023 z_surf_1 to z_surf_2 after ablation,
+2024-10-01T16:00:00+00:00,,z_surf_1,add,-1.6446,auto: 2024 z_surf_1 to z_surf_2 after ablation,
+2025-08-26T17:00:00+00:00,,z_surf_1,add,-1.0008,auto: 2025 z_surf_1 to z_surf_2 after ablation,
+2026-09-12T17:00:00+00:00,,z_surf_1,add,-0.2254,auto: 2026 z_surf_1 to z_surf_2 after ablation,
+2021-09-03T01:00:00+00:00,,z_surf_2,add,-0.3252,auto: 2021 z_surf_2 to z_surf_1 after a gap,
+2024-10-01T16:00:00+00:00,,z_surf_2,add,-0.1353,auto: 2024 z_surf_2 to z_ice_surf at end of ablation,
+2025-08-26T17:00:00+00:00,,z_surf_2,add,-0.0614,auto: 2025 z_surf_2 to z_ice_surf at end of ablation,
+2026-09-12T17:00:00+00:00,,z_surf_2,add,-3.544,auto: 2026 z_surf_2 to z_ice_surf at end of ablation,
+2026-12-10T00:00:00+00:00,,z_surf_combined,dynamic_adjust_after,,shifts above reviewed on 2026-12-10; automatic after,

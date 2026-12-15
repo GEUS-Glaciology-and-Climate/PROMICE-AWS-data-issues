@@ -5,3 +5,5 @@ t0, t1, variable, flag, comment, URL_graphic
 
 
 ,, dsr usr dlr ulr z_pt, NAN, uncalibrated values temporarily removed (bav & mcit),
+,,z_stake,NAN,"no stake sonic ranger connected: z_stake reports the boom sonic ranger over the whole lifetime of the station (confirmed; suggested 2026-12)",
+2019-06-27T00:00:00+00:00,2019-07-08T00:00:00+00:00,z_boom_u,NAN,"first days after installation: the boom distance decreases by 0.08 m while the tripod settles (suggested 2026-12)",
