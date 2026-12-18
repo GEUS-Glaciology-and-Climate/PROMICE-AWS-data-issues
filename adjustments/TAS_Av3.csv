@@ -19,6 +19,8 @@ t0,t1,variable,adjust_function,adjust_value,comment,URL_graphic
 2026-09-03T19:00:00+00:00,,z_ice_surf,add,-6.30,"pressure transducer re-installed on 3 September 2026: continues the level before (suggested 2026-12)",
 2026-04-01T00:00:00+00:00,2026-07-20T00:00:00+00:00,z_ice_surf,max_filter,-999,"pressure transducer rising by 0.4 m in spring 2026 and then decreasing under 1 m of snow (boom and stake): the 2026 season starts at the bend on 20 July (suggested 2026-12)",
 2026-07-10T00:00:00+00:00,2026-08-28T23:00:00+00:00,z_surf_1,max_filter,-999,"boom on the tripod: constant distance from mid-July 2026 while the stake and the transducer show the melt (suggested 2026-12)",
+2026-05-18T12:00:00+00:00,2026-07-21T00:00:00+00:00,z_surf_1,add_linear,-0.08,"auto: 2026 surface lowered progressively from the snow peak of 2026-05-18 to the start of the season, so that it reaches the ice surface (0.08 m below) when the transducer starts (suggested 2026-12)",
+2026-05-18T12:00:00+00:00,2026-07-21T00:00:00+00:00,z_surf_2,add_linear,-0.08,"auto: 2026 surface lowered progressively from the snow peak of 2026-05-18 to the start of the season, so that it reaches the ice surface (0.08 m below) when the transducer starts (suggested 2026-12)",
 # auto-generated 2026-12-09 with pypromice feature/surface-height-ablation-dating
 2026-08-28T23:50:00+00:00,,z_surf_1,add,-2.2767,auto: 2026 z_surf_1 to z_surf_2 after ablation,
 2026-12-10T00:00:00+00:00,,z_surf_combined,dynamic_adjust_after,,shifts above reviewed on 2026-12-10; automatic after,

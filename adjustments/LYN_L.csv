@@ -11,6 +11,13 @@ t0,t1,variable,adjust_function,adjust_value,comment,URL_graphic
 2026-07-10T00:00:00+00:00,2026-10-31T00:00:00+00:00,z_boom_cor_u,min_filter,1.65,"spurious reflector at 1.60 m while the surface is at 2.20-2.42 m (suggested 2026-12)",
 ,,t_i_.*($),min_filter,-30.0,outlier removal (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/146
 ,,t_i_.*($),max_filter,0.1,outlier removal (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/146
+2022-06-01T00:00:00+00:00,2024-09-15T00:00:00+00:00,z_pt_cor,rolling_median_filter,0.2,"transducer spikes of up to 1.5 m around the 2022 installation and isolated dips (suggested 2026-12)",
 
+2024-07-21T19:00:00+00:00,,z_ice_surf,add,-0.35,"auto: transducer at the start of the 2024 season: -0.350 transducer to the ice level left by the previous season, at the start of the season (suggested 2026-12)",
 # auto-generated 2026-12-09 with pypromice feature/surface-height-ablation-dating
+2022-06-01T00:10:00+00:00,,z_ice_surf,add,-10.3656,"auto: z_ice_surf intercept removed; +2.12 so that the transducer starts at the boom surface on 2022-08-01 (transducer restored, suggested 2026-12)",
+2023-06-22T11:00:00+00:00,,z_ice_surf,add,-0.04,"auto: 2023 z_ice_surf to the ice surface at the end of the previous ablation (transducer restored, suggested 2026-12)",
+2022-10-13T10:00:00+00:00,,z_surf_1,add,-0.7946,"auto: 2022 z_surf_1 to z_ice_surf at end of ablation; +2.12 with the transducer (transducer restored, suggested 2026-12)",
+2023-08-27T00:00:00+00:00,,z_surf_1,add,-1.0977,"auto: 2023 z_surf_1 to z_ice_surf at end of ablation (transducer restored, suggested 2026-12)",
+2024-08-28T20:00:00+00:00,,z_surf_1,add,-1.1004,"auto: 2024 z_surf_1 to z_ice_surf at end of ablation (transducer restored, suggested 2026-12); -0.350 transducer to the ice level left by the previous season, at the start of the season (suggested 2026-12)",
 2026-12-10T00:00:00+00:00,,z_surf_combined,dynamic_adjust_after,,shifts above reviewed on 2026-12-10; automatic after,

@@ -15,6 +15,7 @@ t0,t1,variable,adjust_function,adjust_value,comment,URL_graphic
 2019-07-13T12:00:00+00:00,,z_surf_1,add,1.75,manually adjusted by bav,
 
 2008-07-17T18:20:00+00:00,,z_surf_2,add,0.0391,auto: z_surf_2 relative to its first week; z_surf_2 to z_surf_1 in the first week,
+2019-02-07T02:00:00+00:00,2019-06-02T00:00:00+00:00,z_surf_1,add_linear,-0.19,"auto: 2019 z_surf_1 changed progressively by -0.19 m from 2019-02-07 to the start of the season, so that the boom meets the ice surface used in the season (the stake) (suggested 2026-12)",
 # auto-generated 2026-12-09 with pypromice feature/surface-height-ablation-dating
 2008-08-28T23:50:00+00:00,,z_surf_1,add,-0.4123,auto: 2008 z_surf_1 to z_surf_2 after ablation,
 2009-08-28T23:50:00+00:00,,z_surf_1,add,-0.1571,auto: 2009 z_surf_1 to z_surf_2 after ablation,

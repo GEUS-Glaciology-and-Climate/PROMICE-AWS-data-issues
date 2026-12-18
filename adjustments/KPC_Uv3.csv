@@ -5,6 +5,7 @@ t0, t1, variable, adjust_function, adjust_value, comment, URL_graphic
 2026-05-01T00:00:00+00:00,2026-07-17T00:00:00+00:00,z_stake,max_filter,2.67,flagged by bav,
 2026-05-01T00:00:00+00:00,2026-06-20T00:00:00+00:00,z_stake,max_filter,2.4,flagged by bav,
 2026-06-25T00:00:00+00:00,2026-07-20T00:00:00+00:00,z_stake,min_filter,2.4,flagged by bav,
+2026-05-01T00:00:00+00:00,,z_stake_cor,rolling_median_filter,0.15,"isolated false reflections at 3-4.9 m (suggested 2026-12)",
 
 2026-05-01T00:00:00+00:00,,z_surf_2,add,1,flagged by bav,
 

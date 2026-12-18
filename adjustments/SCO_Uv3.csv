@@ -10,10 +10,10 @@ t0,t1,variable,adjust_function,adjust_value,comment,URL_graphic
 2024-08-13T14:10:00+00:00,,z_surf_2,add,0.0373,auto: z_surf_2 relative to its first week; z_surf_2 to z_surf_1 in the first week,
 # auto-generated 2026-12-09 with pypromice feature/surface-height-ablation-dating
 2024-08-13T14:10:00+00:00,,z_ice_surf,add,0.3389,auto: 2024 z_ice_surf to z_surf_2 at start of ablation,
-2026-05-31T20:00:00+00:00,,z_ice_surf,add,-0.2409,auto: 2026 z_ice_surf to z_surf_1 at start of ablation,
+2026-05-31T20:00:00+00:00,,z_ice_surf,add,-0.1609,"auto: 2026 z_ice_surf to z_surf_1 at start of ablation; +0.080 transducer to the ice level left by the previous season, at the start of the season (suggested 2026-12)",
 2024-08-22T22:00:00+00:00,,z_surf_1,add,-0.1541,auto: 2024 z_surf_1 to z_surf_2 after ablation,
 2025-08-30T12:00:00+00:00,,z_surf_1,add,-2.3733,auto: 2025 z_surf_1 to z_ice_surf at end of ablation,
-2026-08-28T14:00:00+00:00,,z_surf_1,add,-3.1266,auto: 2026 z_surf_1 to z_surf_2 after ablation,
+2026-08-28T14:00:00+00:00,,z_surf_1,add,-3.0466,"auto: 2026 z_surf_1 to z_surf_2 after ablation; +0.080 transducer to the ice level left by the previous season, at the start of the season (suggested 2026-12)",
 2024-08-22T22:00:00+00:00,,z_surf_2,add,-0.0668,auto: 2024 z_surf_2 to z_ice_surf at end of ablation,
-2026-08-28T14:00:00+00:00,,z_surf_2,add,-9.7133,auto: 2026 z_surf_2 to z_ice_surf at end of ablation,
+2026-08-28T14:00:00+00:00,,z_surf_2,add,-9.6333,"auto: 2026 z_surf_2 to z_ice_surf at end of ablation; +0.080 transducer to the ice level left by the previous season, at the start of the season (suggested 2026-12)",
 2026-12-10T00:00:00+00:00,,z_surf_combined,dynamic_adjust_after,,shifts above reviewed on 2026-12-10; automatic after,
