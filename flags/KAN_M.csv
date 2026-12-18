@@ -1,9 +1,9 @@
 t0,t1,variable,flag,comment,URL_graphic
 
-2010-08-18T00:00:00+00:00,2011-04-21T00:00:00+00:00,z_stake,NAN,manually flagged by bav,
+2010-08-08T12:00:00+00:00,2011-04-21T00:00:00+00:00,z_stake,NAN,"manually flagged by bav; start moved from 2010-08-18: readings scatter up to 0.4 m from 2010-08-09 and the daily median goes up 0.1 m (suggested 2026-12)",
 2013-10-28T21:00:00+00:00,2013-10-01T00:00:00+00:00,z_stake,CHECKME,Manually flagged by bav,
 2011-11-13T21:00:00+00:00,2012-05-03T22:00:00+00:00,z_stake,CHECKME,Manually flagged by bav,
-2014-09-14T00:00:00+00:00,2015-06-19T00:00:00+00:00,z_stake,NAN,manually flagged by bav,
+2014-09-14T00:00:00+00:00,2015-09-01T00:00:00+00:00,z_stake,NAN,manually flagged by bav; extended from 2015-06-19: 10-min readings spread over ~0.8 m within each day until 2015-08-26 (suggested 2026-12),
 2017-02-10T00:00:00+00:00,2017-02-16T00:00:00+00:00,z_stake,CHECKME,Manually flagged by bav,
 2016-07-16T00:00:00+00:00,2018-06-01T00:00:00+00:00,z_stake,NAN,manually flagged by bav,
 

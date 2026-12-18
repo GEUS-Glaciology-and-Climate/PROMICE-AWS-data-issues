@@ -20,3 +20,6 @@ t0,t1,variable,flag,comment,URL_graphic
 2021-11-05T00:00:00+00:00,2021-11-07T00:00:00+00:00,dlr ulr dsr usr,RIME,automatically detected as rime-affected (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/61
 2022-01-17T00:00:00+00:00,2022-01-19T00:00:00+00:00,dlr ulr dsr usr,RIME,automatically detected as rime-affected (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/61
 2022-02-13T00:00:00+00:00,2022-04-02T00:00:00+00:00,dlr ulr dsr usr,RIME,automatically detected as rime-affected (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/61
+2023-06-01T18:00:00+00:00,2023-06-04T09:00:00+00:00,z_pt,NAN,"jump of +0.3 m for 2.5 days: its end dated the start of ablation on 2023-06-03 (suggested 2026-12)",
+2022-12-04T00:00:00+00:00,2023-02-10T00:00:00+00:00,z_stake,NAN,"stake sonic ranger reading mostly on false bands (2.75, 4.0, 4.4 m) instead of the surface (suggested 2026-12)",
+2023-05-25T00:00:00+00:00,2023-07-09T00:00:00+00:00,z_stake,NAN,"stake on the melting snow: removed so that the 2023 ablation is dated from the pressure transducer once the ice is bare (9 July), the boom giving the snow melt (suggested 2026-12)",

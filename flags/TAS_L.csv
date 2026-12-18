@@ -11,6 +11,7 @@ t0,t1,variable,flag,comment,URL_graphic
 2008-09-15T00:00:00+00:00,2008-12-01T00:00:00+00:00,z_stake,NAN,manually flagged by bav,
 2009-07-11T00:00:00+00:00,2009-10-10T00:00:00+00:00,z_stake,NAN,manually flagged by bav,
 2012-08-01T00:00:00+00:00,2012-10-03T00:00:00+00:00,z_stake,NAN,manually flagged by bav,
+2018-04-01T00:00:00+00:00,2018-08-01T00:00:00+00:00,z_stake,NAN,"sparse readings (3 to 17 a month) with spikes of 2-4 m: lowered z_surf_combined, and so z_ice_surf, by 0.55 m on 2018-04-28 (suggested 2026-12)",
 2009-05-01T00:00:00+00:00,2009-09-01T00:00:00+00:00,z_boom_u,NAN,manually flagged by bav,
 
 2008-09-17T10:00:00+00:00, 2009-05-06T23:00:00+00:00, t_u t_i rh_u rh_i p_u p_i dsr usr dlr ulr wspd_u wspd_i wdir_u wdir_i z_boom_u, NAN, flagged by bav, https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/40
@@ -47,3 +48,4 @@ t0,t1,variable,flag,comment,URL_graphic
 2023-04-04T00:00:00+00:00,2023-04-08T00:00:00+00:00,dlr ulr dsr usr,RIME,automatically detected as rime-affected (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/61
 2024-01-14T00:00:00+00:00,2024-01-20T00:00:00+00:00,dlr ulr dsr usr,RIME,automatically detected as rime-affected (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/61
 2024-01-26T00:00:00+00:00,2024-01-28T00:00:00+00:00,dlr ulr dsr usr,RIME,automatically detected as rime-affected (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/61
+2008-05-13T22:00:00+00:00,2008-06-10T00:00:00+00:00,z_boom_u,NAN,"boom reading 0.32-0.50 m, at the minimum range of the sonic ranger, until the surface moves away with melt on 2008-06-10 (suggested 2026-12)",

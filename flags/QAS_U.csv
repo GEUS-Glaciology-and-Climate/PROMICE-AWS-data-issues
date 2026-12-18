@@ -44,3 +44,4 @@ t0,t1,variable,flag,comment,URL_graphic
 2022-02-14T00:00:00+00:00,2022-04-21T00:00:00+00:00,dlr ulr dsr usr,RIME,automatically detected as rime-affected (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/61
 2022-04-24T00:00:00+00:00,2022-05-17T00:00:00+00:00,dlr ulr dsr usr,RIME,automatically detected as rime-affected (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/61
 2022-10-29T00:00:00+00:00,2022-10-31T00:00:00+00:00,dlr ulr dsr usr,RIME,automatically detected as rime-affected (bav),https://github.com/GEUS-Glaciology-and-Climate/PROMICE-AWS-data-issues/issues/61
+2015-02-04T00:00:00+00:00,2015-08-23T18:00:00+00:00,z_pt_cor,NAN,"transducer flat while the station had fallen: it does not see the melt that the stake shows (suggested 2026-12)",
